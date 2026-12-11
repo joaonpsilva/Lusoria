@@ -2,34 +2,32 @@
 
 
 
+https://raw.githubusercontent.com/joaonpsilva/Lusoria/v0.2/models
+
+
+
 ## Regras
 
 
-
-* Se no teu turno ja deu uma rodada pelos jogadores todos e ninguem comprou peças do mercado podes pedir um reshuffle
-
-poder dar reshuffle de 2 cartas para dar draw de 1
 
 
 
 ## Ajustes Balancing
 
+* fix regras: nao é preciso 9 feitorias
+* no jogo 7 trabalhadores
+* 3 cobradores
 
 
-* torre nerfar para 1 de raio
-* Carta de ação -> 5 ouro
 
 
 
 ## Criticas / Melhorias
 
+* base esta um pouco pequena comparado com as outras
+* torre muito grossa
 
 
-* Verificar tamanho das construções podem ser maiores
-* Dado e fichas coloridas para ser mais facil ver
-* Está dificil de contruir estradas
-* Construtor pode ser maior para ser facilmente identificavel
-* Cobrador sem grande proposito
 
 
 
@@ -72,6 +70,4 @@ poder dar reshuffle de 2 cartas para dar draw de 1
 \- colocou pelo menos 1 tile
 
 \--------------------------
-
-
 
