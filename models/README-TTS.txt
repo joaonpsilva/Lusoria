@@ -1,11 +1,13 @@
 LUSORIA — TABLETOP SIMULATOR MODELS
 
-17 OBJ files, including legacy assets for existing tables.
+18 OBJ files, including legacy assets for existing tables.
 
 UPDATED MODELS
 01-Base.obj     Four identical entrances. The 35 x 35 mm body has four 5 mm roads.
 04-Castelo.obj  Torre. The old filename keeps existing mesh URLs valid.
 11-Estrada.obj  Flat ends. Two 22.5 mm segments span a 45 mm tile.
+15-Aldeia.obj   Detailed print model, 18 mm diameter and 13.057 mm high.
+                Center the disc where the corners of four tiles meet.
 
 Base and Torre each measure 45 x 45 mm including their four built-in roads.
 The tower is 8% narrower and retains its original height and terrace width.
