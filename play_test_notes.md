@@ -2,7 +2,7 @@
 
 
 
-https://raw.githubusercontent.com/joaonpsilva/Lusoria/v0.2/models
+https://raw.githubusercontent.com/joaonpsilva/Lusoria/v0.2/
 
 
 
