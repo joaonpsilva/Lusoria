@@ -29,7 +29,8 @@ Escala: milimetros divididos por 25,4, com Y para cima. Usa a mesma escala em to
 
 ESTRADAS DEBAIXO DA BASE E DA TORRE
 O colisor automatico e uma caixa cheia e nao conhece as ranhuras.
-Na base e na torre, liga Non-Convex e bloqueia a peca (tecla L) depois de a colocar.
+Em Collider, usa 01-Base-Collider.obj na base e 04-Torre-Collider.obj na torre.
+Deixa Non-Convex desligado. Assim as pecas mexem-se e as estradas cabem por baixo.
 
 VERIFICACAO
 As construcoes e figuras tem malhas fechadas e menos de 25 000 vertices.
