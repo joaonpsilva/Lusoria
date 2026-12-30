@@ -1,0 +1,6 @@
+Lusoria_Box_Base: 60 triangles; outward normals; positive volume; UVs in range.
+Lusoria_Box_Lid: 60 triangles; outward normals; positive volume; UVs in range.
+Lusoria_Box_Closed: 12 triangles; outward normals; positive volume; UVs in range.
+Base/lid side clearance: 0.7 mm.
+Texture: 4096 x 4096 RGB JPEG, all ten original Drive faces.
+Not yet tested inside Tabletop Simulator.
