@@ -1,48 +1,36 @@
-LUSORIA — TABLETOP SIMULATOR MODELS
+LUSORIA v0.3: MODELOS PARA O TABLETOP SIMULATOR
 
-18 OBJ files, including legacy assets for existing tables.
+Construcoes e figuras para o mapa hexagonal, aprovadas em 30 de dezembro de 2026.
+Os marcadores de regiao e o ouro sao os mesmos da v0.2.
 
-UPDATED MODELS
-01-Base.obj     Four identical entrances. The 35 x 35 mm body has four 5 mm roads.
-04-Castelo.obj  Torre. The old filename keeps existing mesh URLs valid.
-11-Estrada.obj  Flat ends. Two 22.5 mm segments span a 45 mm tile.
-15-Aldeia.obj   Detailed print model, 18 mm diameter and 13.057 mm high.
-                Center the disc where the corners of four tiles meet.
+MODELOS (largura x profundidade x altura, em mm)
+01-Base.obj                 38 x 33 x 35
+02-Feitoria.obj             28 x 24 x 23
+03-Feitoria-melhorada.obj   28 x 26 x 26
+04-Torre.obj                25 x 22 x 29
+11-Estrada.obj               6 x 25 x 2    da aresta ao centro da peca de mapa
+12-1 a 12-6-Regiao.obj      13 x 12 x 2    marcadores de regiao
+13-Ouro.obj                 moeda
+15-Aldeia.obj               18 x 18 x 12   no canto entre tres pecas
+21-Trabalhador.obj          12 x 12 x 22
+22-Cobrador.obj             12 x 12 x 22
+23-Explorador.obj           12 x 12 x 25
 
-Base and Torre each measure 45 x 45 mm including their four built-in roads.
-The tower is 8% narrower and retains its original height and terrace width.
-The Base uses the same FreeCAD solid as the print STL. Its curved surfaces
-were tessellated for TTS (0.048 mm linear deflection, 0.36 rad angular
-deflection). The manifest marks geometry_preserved as False for this asset
-because the triangle list differs from the print STL. Torre and Estrada
-retain their original STL triangles. Estabulo and Mercado are legacy files.
+Peca de mapa: 50 mm entre lados opostos, 1,9685 unidades.
 
-IMPORT
-1. Download the chosen OBJ files and white.png from this folder.
-2. In TTS: Objects > Components > Custom > Model (Custom Model).
-3. Model/Mesh: choose the appropriate .obj file.
-4. Diffuse/Image: choose the supplied white.png. Use Color Tint to select a player colour.
-5. Type: Figurine for meeples; Generic for buildings, roads and region markers; Coin for gold.
-6. Leave Collider blank to use the automatic box collider. Leave Non-Convex off.
-7. When prompted, use Cloud for models and white.png to make them available to other players.
-   A Google Drive preview URL is not a direct model URL; download the files before importing.
+IMPORTAR
+1. Objects > Components > Custom > Model.
+2. Model/Mesh: o ficheiro .obj. Diffuse/Image: white.png.
+3. Color Tint: a cor do jogador (vermelho, azul, laranja ou branco).
+4. Type: Figurine para as figuras, Generic para construcoes, estradas e
+   marcadores, Coin para o ouro.
+5. Escolhe Cloud quando o jogo perguntar, para os outros jogadores verem.
+Escala: milimetros divididos por 25,4, com Y para cima. Usa a mesma escala em todos.
 
-SCALE AND ORIENTATION
-The models use Y as the vertical axis and are centered on their bounding boxes.
-Meeples are upright. Dimensions are converted from millimetres by dividing by 25.4,
-matching the previous TTS exports. A 45 mm tile is 1.771653543 of these model units;
-a road segment spans 22.5 mm (0.885826772 units).
-Keep the same object scale on every imported model to preserve their relative sizes.
-If the existing board uses another scale, apply the same scale multiplier to all models.
+ESTRADAS DEBAIXO DA BASE E DA TORRE
+O colisor automatico e uma caixa cheia e nao conhece as ranhuras.
+Na base e na torre, liga Non-Convex e bloqueia a peca (tecla L) depois de a colocar.
 
-CHECKS
-All OBJs have triangular faces, explicit outward normals and a white-texture UV coordinate.
-The saved OBJs were read back: closed edges, consistent winding, positive volume,
-matching dimensions and triangle connectivity against each export mesh.
-All are below 25,000 vertices even when counting each triangle corner separately.
-The CSV lists source Drive links, source modification times, sizes and checksums.
-The updated OBJs were imported in Blender. Dimensions and triangle counts match.
-The files have not been tested inside the Tabletop Simulator application.
-
-Official import reference:
-https://kb.tabletopsimulator.com/custom-content/custom-model/
+VERIFICACAO
+As construcoes e figuras tem malhas fechadas e menos de 25 000 vertices.
+Os ficheiros ainda nao foram abertos no Tabletop Simulator.
