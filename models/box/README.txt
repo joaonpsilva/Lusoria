@@ -1,8 +1,8 @@
 LUSÓRIA — TABLETOP SIMULATOR BOX
-Artwork: the 10 original sRGB faces in Drive/latest/Lusoria-Caixa-Faces.
+Artwork: the v0.3 box faces (v0.3/Caixa/Imagens-sRGB).
 
 QUICKEST IMPORT: CLOSED BOX
-1. Extract this ZIP into a permanent local folder.
+1. Download this folder into a permanent local folder.
 2. In Tabletop Simulator: Objects > Components > Custom > Model.
    (The 2.0 beta may call this Custom Object.) Place the placeholder.
 3. Model/Mesh: choose Lusoria_Box_Closed.obj.
@@ -46,11 +46,9 @@ The closed model is a simplified solid alternative with a 72 mm height.
 
 FILES
 3 triangulated display meshes, 2 compound collision meshes, one 4096 px
-RGB texture atlas, a shared MTL for ordinary 3D viewers, a preview image,
-and this guide. TTS uses the Diffuse/Image field rather than the MTL file.
-Lusoria_Box_Preview.blend is an optional Blender scene with the texture packed.
+RGB texture atlas, a shared MTL for ordinary 3D viewers and this guide. TTS uses the Diffuse/Image field rather than the MTL file.
 
 VALIDATION
 Mesh normals, UV bounds, triangle counts, dimensional clearance checked.
-Preview rendered from the actual mesh and texture. TTS itself has not been
+The meshes are the same as in v0.2. TTS itself has not been
 run here, so import/physics need a final check inside your game.
