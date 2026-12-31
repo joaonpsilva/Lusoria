@@ -15,6 +15,7 @@ MODELOS (largura x profundidade x altura, em mm)
 21-Trabalhador.obj          12 x 12 x 22
 22-Cobrador.obj             12 x 12 x 22
 23-Explorador.obj           12 x 12 x 25
+24-Barco.obj                16 x 11 x 19   marcador de pontos, em tiles/rio_pontos.png
 
 Peca de mapa: 50 mm entre lados opostos, 1,9685 unidades.
 
