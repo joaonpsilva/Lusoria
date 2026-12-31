@@ -1,0 +1,25 @@
+LUSORIA v0.3 - PECAS PARA O MAPA HEXAGONAL
+Aprovadas em 30 de dezembro de 2026.
+
+01_STL           para imprimir, em milimetros, a 100%, ja de pe
+02_STEP          para editar as construcoes (as figuras so existem em STL)
+Os ficheiros .obj para o Tabletop Simulator estao na pasta models
+
+Peca                    Tamanho (mm)    Por jogador
+01-Base                 38 x 33 x 35    2
+02-Feitoria             28 x 24 x 23    4
+03-Feitoria-melhorada   28 x 26 x 26    2
+04-Torre                25 x 22 x 29    2
+11-Estrada               6 x 25 x 2     10
+15-Aldeia               18 x 18 x 12    5
+21-Trabalhador          12 x 12 x 22    7
+22-Cobrador             12 x 12 x 22    3
+23-Explorador           12 x 12 x 25    1
+
+As estradas entram nas ranhuras por baixo da base e da torre, ate ao centro da peca de mapa.
+Ponto de partida para imprimir: PLA, bico de 0,4 mm, camada de 0,16 mm, sem suportes.
+So foi verificado no computador. Imprime primeiro uma peca de cada.
+
+Os marcadores de regiao (12-1 a 12-6) e o ouro (13) sao os mesmos da v0.2 e estao nas mesmas pastas.
+
+O saco de fichas com numero saiu do jogo. Em vez dele usa-se um dado normal de 1 a 6.
