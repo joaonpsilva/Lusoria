@@ -1,5 +1,5 @@
 LUSORIA v0.3 - PECAS PARA O MAPA HEXAGONAL
-Aprovadas em 30 de dezembro de 2026.
+Aprovadas em 30 de dezembro de 2026. O barco e de 31 de dezembro e ainda nao foi aprovado.
 
 01_STL           para imprimir, em milimetros, a 100%, ja de pe
 02_STEP          para editar as construcoes (as figuras so existem em STL)
@@ -15,9 +15,11 @@ Peca                    Tamanho (mm)    Por jogador
 21-Trabalhador          12 x 12 x 22    7
 22-Cobrador             12 x 12 x 22    3
 23-Explorador           12 x 12 x 25    1
+24-Barco                16 x 11 x 19    1    marcador de pontos, no tabuleiro do rio
 
 As estradas entram nas ranhuras por baixo da base e da torre, ate ao centro da peca de mapa.
 Ponto de partida para imprimir: PLA, bico de 0,4 mm, camada de 0,16 mm, sem suportes.
+O barco pode precisar de suportes por baixo da vela.
 So foi verificado no computador. Imprime primeiro uma peca de cada.
 
 Os marcadores de regiao (12-1 a 12-6) e o ouro (13) sao os mesmos da v0.2 e estao nas mesmas pastas.
