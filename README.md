@@ -9,7 +9,7 @@ Versão com mapa de peças hexagonais e arte nova. A versão com peças quadrada
 - `models/`: construções, figuras, marcadores, ouro e caixa para o Tabletop Simulator
 - `models/3d_print/`: os mesmos modelos para imprimir (STL) e editar (STEP)
 - `rules.pdf`: livro de regras
-- `sound/`, `util/`: música, dado e mesa
+- `sound/`, `util/`: música, dado, mesa e fundo 360º (`fundo-sala-360.jpg`)
 
 As imagens das cartas estão aqui em tamanho reduzido. As originais estão no Canva e na pasta `v0.3` do computador.
 
